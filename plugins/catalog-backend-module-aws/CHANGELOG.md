@@ -1,5 +1,14 @@
 # @backstage/plugin-catalog-backend-module-aws
 
+## 0.4.32-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-plugin-api@1.13.0-next.0
+  - @backstage/backend-defaults@0.20.1-next.0
+  - @backstage/plugin-catalog-node@5.0.0-next.0
+
 ## 0.4.31
 
 ### Patch Changes
